@@ -1,0 +1,19 @@
+{
+  "Milestone6": [
+    {
+      "files": [
+        {
+          "inputFile": "milestone6.json",
+          "outputFile": "generatedOutputFile6.txt",
+          "errorLogFile": "logFile6.txt"
+        }
+      ],
+      "defaultVariables": [
+        {
+          "FIFOListSize": 5,
+          "hashTableSize": 11
+        }
+      ]
+    }
+  ]
+}
